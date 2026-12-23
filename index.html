@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1 id="formTitle">Welcome Back!</h1>
+        <p id="formSubtitle">Please login to your account</p>
+
+        <form id="authForm">
+
+            <input type="text" id="name"
+                placeholder="Enter your name" hidden>
+
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <input type="password" id="password"
+                placeholder="Enter your password" required>
+
+            <label class="show-password">
+                <input type="checkbox" id="showPassword">
+                Show Password
+            </label>
+
+            <button type="submit" id="submitBtn">
+                Login
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <p class="switch">
+            <span id="switchText">Don't have an account?</span>
+            <a href="#" id="switchBtn">Sign Up</a>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
